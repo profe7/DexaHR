@@ -1,0 +1,136 @@
+.employees-heading {
+  margin: 0 0 1.25rem;
+  font-size: clamp(1.75rem, 5vw, 2.5rem);
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+}
+
+.employees-layout {
+  display: grid;
+  grid-template-columns: 18rem minmax(0, 1fr);
+  align-items: start;
+  gap: 1rem;
+}
+
+.employee-panel {
+  min-width: 0;
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  background: white;
+  box-shadow: 0 0.5rem 1.5rem #1727350a;
+}
+
+.employee-form {
+  display: grid;
+  gap: 1rem;
+  padding: 1.25rem;
+}
+
+.employee-form h2,
+.employee-directory-title {
+  margin: 0;
+  font-size: 1.125rem;
+}
+
+.employee-form label {
+  display: grid;
+  gap: 0.375rem;
+  font-weight: 600;
+}
+
+.employee-form input,
+.employee-submit {
+  min-height: 2.75rem;
+  padding: 0.625rem 0.75rem;
+  border-radius: 0.5rem;
+}
+
+.employee-form input {
+  width: 100%;
+  border: 1px solid #8b9ba6;
+  color: inherit;
+  font-weight: 400;
+}
+
+.employee-submit {
+  border: 0;
+  background: var(--accent);
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.employee-submit:hover:enabled {
+  background: var(--accent-hover);
+}
+
+.employee-submit:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.employee-directory-title {
+  padding: 1rem;
+}
+
+.employee-message {
+  margin: 0;
+  padding: 0.75rem 1rem;
+  color: var(--muted);
+}
+
+.employee-error {
+  border-radius: 0.5rem;
+  background: #fff1f0;
+  color: #9f1c16;
+}
+
+.employee-success {
+  background: var(--accent-light);
+  color: var(--accent);
+}
+
+.password-form-hint {
+  margin: 0;
+  color: var(--muted);
+}
+
+.employee-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.employee-table-scroll {
+  overflow: auto;
+  border-radius: 0 0 1rem 1rem;
+}
+
+.employee-table {
+  width: 100%;
+  min-width: 24rem;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.employee-table th,
+.employee-table td {
+  padding: 0.75rem 1rem;
+}
+
+.employee-table th {
+  background: #f1f7f6;
+  color: var(--accent);
+  font-size: 0.875rem;
+}
+
+.employee-table td {
+  border-top: 1px solid var(--border);
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 48rem) {
+  .employees-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

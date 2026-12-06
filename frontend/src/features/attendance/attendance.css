@@ -1,0 +1,156 @@
+.attendance-heading {
+  margin: 0 0 1.25rem;
+  font-size: clamp(1.75rem, 5vw, 2.5rem);
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+}
+
+.attendance-panel {
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  background: white;
+  box-shadow: 0 0.5rem 1.5rem #1727350a;
+}
+
+.check-in {
+  max-width: 36rem;
+  margin: 0 auto;
+}
+
+.check-in-form {
+  display: grid;
+  gap: 1rem;
+  padding: clamp(1rem, 4vw, 1.75rem);
+}
+
+.photo-field {
+  min-width: 0;
+  padding: 1rem;
+  border: 1px dashed #8b9ba6;
+  border-radius: 0.75rem;
+  background: #f6faf9;
+}
+
+.photo-field label {
+  display: block;
+  font-weight: 700;
+}
+
+.photo-field p {
+  margin: 0.25rem 0 0.75rem;
+  color: var(--muted);
+}
+
+.photo-field input {
+  width: 100%;
+  color: var(--muted);
+}
+
+.photo-field input::file-selector-button {
+  margin-right: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  background: white;
+  color: var(--accent);
+  cursor: pointer;
+}
+
+.check-in-submit {
+  min-height: 2.75rem;
+  border: 0;
+  border-radius: 0.5rem;
+  background: var(--accent);
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.check-in-submit:hover:enabled {
+  background: var(--accent-hover);
+}
+
+.check-in-submit:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.attendance-error,
+.attendance-success,
+.attendance-notice {
+  margin: 0;
+  padding: 0.875rem 1rem;
+}
+
+.attendance-error {
+  border-radius: 0.5rem;
+  color: #9f1c16;
+  background: #fff1f0;
+}
+
+.attendance-success {
+  border-radius: 0.5rem;
+  color: var(--accent);
+  background: var(--accent-light);
+}
+
+.attendance-notice {
+  color: var(--muted);
+}
+
+.attendance-table-wrap {
+  overflow: auto;
+}
+
+.attendance-table {
+  width: 100%;
+  min-width: 27rem;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.attendance-table th,
+.attendance-table td {
+  padding: 0.875rem 1rem;
+}
+
+.attendance-table th {
+  background: #f1f7f6;
+  color: var(--accent);
+  font-size: 0.875rem;
+}
+
+.attendance-table td {
+  border-top: 1px solid var(--border);
+}
+
+.attendance-table tbody tr:hover {
+  background: #f8fbfa;
+}
+
+.photo-preview {
+  margin-top: 1rem;
+  padding: 1rem;
+}
+
+.photo-preview-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.photo-preview-header h2 {
+  margin: 0;
+  font-size: 1.125rem;
+}
+
+.photo-preview-image {
+  display: block;
+  max-width: 100%;
+  max-height: 60vh;
+  margin: 0 auto;
+  border-radius: 0.5rem;
+}

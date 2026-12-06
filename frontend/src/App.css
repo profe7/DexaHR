@@ -1,0 +1,80 @@
+.workspace-header {
+  border-bottom: 1px solid var(--border);
+  background: white;
+}
+
+.workspace-header-content,
+.workspace {
+  width: min(100% - 2rem, 68rem);
+  margin: 0 auto;
+}
+
+.workspace-header-content,
+.workspace-account {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.workspace-header-content {
+  min-height: 4.25rem;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 0.75rem 0;
+}
+
+.workspace-brand {
+  color: var(--accent);
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+.workspace-account {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.workspace {
+  padding: 2.5rem 0;
+}
+
+.secondary-button {
+  min-height: 2.5rem;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  background: white;
+  color: var(--accent);
+  font-weight: 650;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.secondary-button:hover {
+  background: var(--accent-light);
+  border-color: var(--accent);
+}
+
+.session-actions,
+.hr-view-switcher {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.hr-view-switcher {
+  margin-bottom: 1.5rem;
+}
+
+.hr-view-switcher button[aria-pressed='true'] {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: white;
+}
+
+@media (max-width: 38rem) {
+  .workspace {
+    padding: 1.5rem 0;
+  }
+}

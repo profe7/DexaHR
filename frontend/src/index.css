@@ -1,0 +1,31 @@
+:root {
+  --accent: #075e54;
+  --accent-hover: #064940;
+  --accent-light: #e5f3ef;
+  --border: #dce5ea;
+  --muted: #4f6472;
+  font-family: system-ui, sans-serif;
+  color: #172735;
+  background: #f2f6f8;
+  line-height: 1.5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+input,
+button {
+  font: inherit;
+}
+
+button:focus-visible,
+input:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid #0f766e;
+  outline-offset: 2px;
+}
