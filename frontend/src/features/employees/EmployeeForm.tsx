@@ -53,7 +53,7 @@ export function EmployeeForm({
 
   return (
     <form
-      className="employee-form employee-panel"
+      className="employee-form workspace-panel"
       aria-labelledby="employee-form-title"
       onSubmit={handleSubmit}
     >

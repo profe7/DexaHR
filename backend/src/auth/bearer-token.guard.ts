@@ -3,7 +3,6 @@ import { JwtService } from '@nestjs/jwt';
 import type { Request } from 'express';
 import { AppError } from '../common/errors/app-error';
 import { EmployeeRole } from '../employees/employee.entity';
-import { Observable } from 'rxjs';
 
 export type AuthenticatedRequest = Request & {
   user: { id: number; role: EmployeeRole };

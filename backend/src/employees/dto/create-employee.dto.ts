@@ -1,5 +1,4 @@
 import { IsEmail, IsString, Length, Matches, MaxLength } from 'class-validator';
-import { StringLiteral } from 'typescript';
 
 export class CreateEmployeeDto {
   @IsString()

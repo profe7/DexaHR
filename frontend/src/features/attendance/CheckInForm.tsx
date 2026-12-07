@@ -43,10 +43,10 @@ export function CheckInForm({ accessToken }: CheckInFormProps) {
 
   return (
     <section className="check-in" aria-labelledby="check-in-title">
-      <h1 className="attendance-heading" id="check-in-title">
+      <h1 className="workspace-heading" id="check-in-title">
         WFH check-in
       </h1>
-      <form className="attendance-panel check-in-form" onSubmit={handleSubmit}>
+      <form className="workspace-panel check-in-form" onSubmit={handleSubmit}>
         <div className="photo-field">
           <label htmlFor="check-in-photo">Attendance photo</label>
           <p id="check-in-photo-help">Choose a JPEG or PNG under 5 MB.</p>

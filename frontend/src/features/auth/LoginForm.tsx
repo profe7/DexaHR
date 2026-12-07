@@ -24,7 +24,9 @@ export function LoginForm({ onSignIn }: LoginFormProps) {
       });
       onSignIn(session);
     } catch (error) {
-      setErrorMessage(error instanceof Error ? error.message : 'Sign-in failed.');
+      setErrorMessage(
+        error instanceof Error ? error.message : 'Sign-in failed.',
+      );
     } finally {
       setIsSubmitting(false);
     }
@@ -48,7 +50,9 @@ export function LoginForm({ onSignIn }: LoginFormProps) {
       </label>
 
       {errorMessage && (
-        <p className={styles.error} role="alert">{errorMessage}</p>
+        <p className={styles.error} role="alert">
+          {errorMessage}
+        </p>
       )}
 
       <button type="submit" disabled={isSubmitting}>

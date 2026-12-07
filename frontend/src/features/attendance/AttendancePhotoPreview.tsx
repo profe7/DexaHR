@@ -43,7 +43,7 @@ export function AttendancePhotoPreview({
 
   return (
     <section
-      className="attendance-panel photo-preview"
+      className="workspace-panel photo-preview"
       aria-labelledby="photo-preview-title"
     >
       <div className="photo-preview-header">

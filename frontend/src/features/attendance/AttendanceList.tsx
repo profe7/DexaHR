@@ -18,11 +18,11 @@ export function AttendanceList({ accessToken }: { accessToken: string }) {
 
   return (
     <section aria-labelledby="attendance-title">
-      <h1 className="attendance-heading" id="attendance-title">
+      <h1 className="workspace-heading" id="attendance-title">
         Attendance records
       </h1>
       {page.errorMessage && (
-        <div>
+        <div className="list-error">
           <p className="attendance-error" role="alert">
             {page.errorMessage}
           </p>
@@ -36,12 +36,12 @@ export function AttendanceList({ accessToken }: { accessToken: string }) {
         </div>
       )}
       {page.isLoading && (
-        <p className="attendance-panel attendance-notice" role="status">
+        <p className="workspace-panel attendance-notice" role="status">
           Loading attendance…
         </p>
       )}
       {records?.length === 0 && (
-        <p className="attendance-panel attendance-notice">
+        <p className="workspace-panel attendance-notice">
           {page.pageNumber === 1
             ? 'No check-ins yet.'
             : 'No check-ins on this page.'}
@@ -50,7 +50,7 @@ export function AttendanceList({ accessToken }: { accessToken: string }) {
 
       {records && records.length > 0 && (
         <div
-          className="attendance-panel attendance-table-wrap"
+          className="workspace-panel attendance-table-wrap"
           role="region"
           aria-labelledby="attendance-title"
           tabIndex={0}

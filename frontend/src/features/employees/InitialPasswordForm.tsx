@@ -49,7 +49,7 @@ export function InitialPasswordForm({
 
   return (
     <form
-      className="employee-form employee-panel"
+      className="employee-form workspace-panel"
       aria-labelledby="initial-password-title"
       onSubmit={handleSubmit}
     >

@@ -2,7 +2,6 @@ import { CanActivate, ExecutionContext, Injectable } from '@nestjs/common';
 import { AppError } from '../common/errors/app-error';
 import { EmployeeRole } from '../employees/employee.entity';
 import type { AuthenticatedRequest } from './bearer-token.guard';
-import { Observable } from 'rxjs';
 
 @Injectable()
 export class HrGuard implements CanActivate {

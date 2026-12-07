@@ -21,7 +21,7 @@ export function EmployeeList({ accessToken }: { accessToken: string }) {
 
   return (
     <section aria-labelledby="employees-title">
-      <h1 className="employees-heading" id="employees-title">
+      <h1 className="workspace-heading" id="employees-title">
         Employees
       </h1>
 
@@ -58,7 +58,10 @@ export function EmployeeList({ accessToken }: { accessToken: string }) {
           />
         )}
 
-        <section className="employee-panel" aria-labelledby="directory-title">
+        <section
+          className="workspace-panel employee-directory"
+          aria-labelledby="directory-title"
+        >
           <h2 className="employee-directory-title" id="directory-title">
             Employee directory
           </h2>
@@ -68,7 +71,7 @@ export function EmployeeList({ accessToken }: { accessToken: string }) {
             </p>
           )}
           {page.errorMessage && (
-            <div>
+            <div className="list-error">
               <p className="employee-message employee-error" role="alert">
                 {page.errorMessage}
               </p>
@@ -93,15 +96,6 @@ export function EmployeeList({ accessToken }: { accessToken: string }) {
                 : 'No employees on this page.'}
             </p>
           )}
-          <PaginationControls
-            label="Employee directory pages"
-            pageNumber={page.pageNumber}
-            hasNext={page.hasNext}
-            isLoading={page.isLoading}
-            onPrevious={page.previousPage}
-            onNext={page.nextPage}
-          />
-
           {employees && employees.length > 0 && (
             <div
               className="employee-table-scroll"
@@ -167,6 +161,14 @@ export function EmployeeList({ accessToken }: { accessToken: string }) {
               </table>
             </div>
           )}
+          <PaginationControls
+            label="Employee directory pages"
+            pageNumber={page.pageNumber}
+            hasNext={page.hasNext}
+            isLoading={page.isLoading}
+            onPrevious={page.previousPage}
+            onNext={page.nextPage}
+          />
         </section>
       </div>
     </section>

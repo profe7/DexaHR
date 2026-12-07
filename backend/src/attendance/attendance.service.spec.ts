@@ -128,8 +128,9 @@ describe('AttendanceService', () => {
   });
 
   it('uses timestamp and ID together to page through tied check-ins', async () => {
-    const row = { id: 8, submittedAt } as Attendance;
-    records.find.mockResolvedValue([row, { ...row, id: 7 }]);
+    const row = Object.assign(new Attendance(), { id: 8, submittedAt });
+    const olderRow = Object.assign(new Attendance(), { id: 7, submittedAt });
+    records.find.mockResolvedValue([row, olderRow]);
 
     await expect(
       service.findPageForHr(1, `${submittedAt.toISOString()}|9`),
